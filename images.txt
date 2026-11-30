@@ -1,1 +1,1 @@
-velero/velero:v1.15.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/velero:v1.15.0
+velero/velero-plugin-for-aws:v1.9.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/velero-plugin-for-aws:v1.9.0
