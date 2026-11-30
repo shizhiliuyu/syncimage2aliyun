@@ -1,1 +1,1 @@
-nginx:1.21.3-alpine to registry.cn-hangzhou.aliyuncs.com/super-ghost/nginx:1.21.3-alpine
+velero/velero:v1.15.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/velero:v1.15.0
