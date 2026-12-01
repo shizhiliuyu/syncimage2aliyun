@@ -1,1 +1,1 @@
-alpine:latest to registry.cn-hangzhou.aliyuncs.com/super-ghost/alpine:latest
+t8y2/dbx:latest to registry.cn-hangzhou.aliyuncs.com/super-ghost/dbx:latest
