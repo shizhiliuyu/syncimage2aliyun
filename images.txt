@@ -1,1 +1,1 @@
-docker.io/docker/dockerfile:1.7 to registry.cn-hangzhou.aliyuncs.com/super-ghost/dockerfile:1.7
+ubuntu:24.04 to registry.cn-hangzhou.aliyuncs.com/super-ghost/ubuntu:24.04
