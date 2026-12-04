@@ -1,2 +1,1 @@
-quay.io/prometheus/prometheus:v3.16.0-distroless to registry.cn-hangzhou.aliyuncs.com/super-ghost/prometheus:v3.16.0-distroless
-docker.io/grafana/grafana:13.3.2-distroless to registry.cn-hangzhou.aliyuncs.com/super-ghost/grafana:13.3.2-distroless
+docker.io/library/busybox:1.38.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/busybox:1.38.0
