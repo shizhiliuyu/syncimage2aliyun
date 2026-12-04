@@ -1,1 +1,10 @@
-ubuntu:24.04 to registry.cn-hangzhou.aliyuncs.com/super-ghost/ubuntu:24.04
+quay.io/prometheus-operator/prometheus-operator:v0.95.2 to registry.cn-hangzhou.aliyuncs.com/super-ghost/prometheus-operator:v0.95.2
+quay.io/prometheus-operator/prometheus-config-reloader:v0.95.2 to registry.cn-hangzhou.aliyuncs.com/super-ghost/prometheus-config-reloader:v0.95.2
+quay.io/prometheus/prometheus:v3.16.0-distroless to registry.cn-hangzhou.aliyuncs.com/super-ghost/prometheus:v3.16.0-distroless
+quay.io/prometheus/alertmanager:v0.35.1 to registry.cn-hangzhou.aliyuncs.com/super-ghost/alertmanager:v0.35.1
+quay.io/prometheus/node-exporter:v1.13.1-distroless to registry.cn-hangzhou.aliyuncs.com/super-ghost/node-exporter:v1.13.1-distroless
+registry.k8s.io/kube-state-metrics/kube-state-metrics:v2.20.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/kube-state-metrics:v2.20.0
+docker.io/grafana/grafana:13.3.2-distroless to registry.cn-hangzhou.aliyuncs.com/super-ghost/grafana:13.3.2-distroless
+quay.io/kiwigrid/k8s-sidecar:2.14.3 to registry.cn-hangzhou.aliyuncs.com/super-ghost/k8s-sidecar:2.14.3
+ghcr.io/jkroepke/kube-webhook-certgen:1.11.1 to registry.cn-hangzhou.aliyuncs.com/super-ghost/kube-webhook-certgen:1.11.1
+docker.io/feiyu563/prometheus-alert:v4.9.1 to registry.cn-hangzhou.aliyuncs.com/super-ghost/prometheus-alert:v4.9.1
