@@ -1,6 +1,2 @@
-docker.io/apecloud/spilo:17.5 to registry.cn-hangzhou.aliyuncs.com/super-ghost/spilo:17.5
-docker.io/apecloud/spilo-init:0.2 to registry.cn-hangzhou.aliyuncs.com/super-ghost/spilo-init:0.2
-docker.io/apecloud/wal-g-pg:3.0.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/wal-g-pg:3.0.0
-docker.io/apecloud/dbctl:0.2.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/dbctl:0.2.0
-docker.io/apecloud/postgres-exporter:v0.15.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/postgres-exporter:v0.15.0
-docker.io/apecloud/pgbouncer:1.19.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/pgbouncer:1.19.0
+alpine/helm:3.14.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/helm:3.14.0
+python:3.11 to registry.cn-hangzhou.aliyuncs.com/super-ghost/python:3.11
