@@ -1,2 +1,1 @@
-alpine/helm:3.14.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/helm:3.14.0
-python:3.11 to registry.cn-hangzhou.aliyuncs.com/super-ghost/python:3.11
+ghcr.io/jkroepke/kube-webhook-certgen:1.11.1 to registry.cn-hangzhou.aliyuncs.com/super-ghost/kube-webhook-certgen:1.11.1
