@@ -1,1 +1,1 @@
-prom/blackbox-exporter:v0.30.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/blackbox-exporter:v0.30.0
+elasticsearch:8.5.3 to registry.cn-hangzhou.aliyuncs.com/super-ghost/elasticsearch:8.5.3
