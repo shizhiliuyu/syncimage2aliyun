@@ -1,4 +1,1 @@
-docker.io/grafana/loki:3.6.24 to registry.cn-hangzhou.aliyuncs.com/super-ghost/loki:3.6.24
-docker.io/nginxinc/nginx-unprivileged:1.29-alpine to registry.cn-hangzhou.aliyuncs.com/super-ghost/nginx-unprivileged:1.29-alpine
-docker.io/otel/opentelemetry-collector-contrib:0.167.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/opentelemetry-collector-contrib:0.167.0
-docker.io/kiwigrid/k8s-sidecar:2.5.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/k8s-sidecar:2.5.0
+docker.io/grafana/tempo:3.1.2 to registry.cn-hangzhou.aliyuncs.com/super-ghost/tempo:3.1.2
