@@ -1,1 +1,1 @@
-grafana/tempo:3.1.2 to registry.cn-hangzhou.aliyuncs.com/super-ghost/tempo:3.1.2
+grafana/tempo:3.1.2-amd64 to registry.cn-hangzhou.aliyuncs.com/super-ghost/tempo:3.1.2-amd64
