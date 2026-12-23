@@ -1,1 +1,2 @@
-grafana/tempo:3.1.2-amd64 to registry.cn-hangzhou.aliyuncs.com/super-ghost/tempo:3.1.2-amd64
+ghcr.io/open-telemetry/opentelemetry-operator/opentelemetry-operator:0.165.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/opentelemetry-operator:0.165.0
+ghcr.io/open-telemetry/opentelemetry-operator/autoinstrumentation-java:2.34.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/autoinstrumentation-java:2.34.0
