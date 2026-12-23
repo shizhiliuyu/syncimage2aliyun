@@ -1,2 +1,2 @@
-ghcr.io/open-telemetry/opentelemetry-operator/opentelemetry-operator:0.165.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/opentelemetry-operator:0.165.0
-ghcr.io/open-telemetry/opentelemetry-operator/autoinstrumentation-java:2.34.0 to registry.cn-hangzhou.aliyuncs.com/super-ghost/autoinstrumentation-java:2.34.0
+ghcr.io/open-telemetry/opentelemetry-operator/autoinstrumentation-nodejs:0.84.1 to registry.cn-hangzhou.aliyuncs.com/super-ghost/autoinstrumentation-nodejs:0.84.1
+ghcr.io/open-telemetry/opentelemetry-operator/autoinstrumentation-python:0.67b1 to registry.cn-hangzhou.aliyuncs.com/super-ghost/autoinstrumentation-python:0.67b1
